@@ -1,7 +1,7 @@
 Welcome to the rosgenrr wiki!
 
 Questions:
-- are the camp creek LIDAR pdfs just there for documentation on the watershed data source / metadata? Should we be actively using this in some way?
+- are the camp creek LIDAR pdfs just there for documentation on the watershed data source / metadata? Should we be actively using this in some way? If they're supplementary metadata, we should include a note about them in the johndaywshed.pdf 
 - do students need to read the EPA training module on Rosgen? just for reference?
 - artifact of a square lattice in the DEM? Were these from original LiDAR collection/processing, or maybe an artifact of resampling while projecting?
 - I think we can have students create a graphic model for this, based off of detailed outline of the procedure.
