@@ -12,6 +12,7 @@ Questions:
 - what's the end game?
 
 Tutorial tips:
+- moving everything for GRASS into one document, for printing and easy access.
 - use numbered headings for visual separation, word/PDF navigation, and potential to add cover page with table of contents
 - distinguish algorithm names, buttons, variables, etc. with consistent formatting
 - choose one way to illustrate an algorithm and its settings in the instructions and use throughout in a way that visually distinguishes it from other explanatory steps / instructions
